@@ -57,4 +57,7 @@ The game uses free assets from [Kenney's Space Shooter Redux pack](https://openg
 - Multiple weapons
 - Particle effects
 
-This project showcases advanced Python skills including object-oriented programming, game state management, file I/O, sprite collision, and UI rendering.
+This project showcases advanced Python skills including object-oriented programming, game state management, file I/O, sprite collision, and UI renderin
+
+<img width="806" height="627" alt="game" src="https://github.com/user-attachments/assets/2e071e55-43f7-435b-b6cb-904383f9791b" />
+
